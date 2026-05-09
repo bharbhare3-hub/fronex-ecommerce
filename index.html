@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fronex | Everything You Need</title>
+    <meta name="description" content="Fronex - The ultimate multi-category e-commerce platform.">
+    <!-- Google Fonts: Playfair Display for headings (Luxury) and Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=1.0.1">
+</head>
+<body>
+    <!-- Splash Screen Animation -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-logo">Fron<span>ex</span></h1>
+            <p class="splash-tagline">Everything You Need.</p>
+        </div>
+    </div>
+
+    <!-- Overlay for mobile menu -->
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo" data-link>
+                Fron<span>ex</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link" data-link>Home</a></li>
+                    <li class="nav-item"><a href="#shop" class="nav-link" data-link>Shop</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" data-link>Contact Us</a></li>
+                    <li class="nav-item" id="nav-admin" style="display: none;"><a href="#admin" class="nav-link" data-link style="color: var(--accent-gold);"><i class="fas fa-shield-alt"></i> Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-icons">
+                <a href="#shop" class="icon-btn search-trigger" aria-label="Search" data-link>
+                    <i class="fas fa-search"></i>
+                </a>
+                <a href="#profile" class="icon-btn" aria-label="Account" data-link>
+                    <i class="far fa-user"></i>
+                </a>
+                <a href="#wishlist" class="icon-btn" id="wishlist-trigger" aria-label="Wishlist" data-link>
+                    <i class="far fa-heart"></i>
+                    <span class="badge" id="wishlist-badge">0</span>
+                </a>
+                <a href="#cart" class="icon-btn cart-btn" aria-label="Cart" data-link>
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge" id="cart-badge">0</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Category Sub-Navigation -->
+        <div class="category-bar">
+            <div class="container category-scroll">
+                <a href="#shop?category=fashion" class="cat-link">Fashion</a>
+                <a href="#shop?category=electronics" class="cat-link">Electronics</a>
+                <a href="#shop?category=home" class="cat-link">Home & Kitchen</a>
+                <a href="#shop?category=beauty" class="cat-link">Beauty</a>
+                <a href="#shop?category=toys" class="cat-link">Toys</a>
+                <a href="#shop?category=sports" class="cat-link">Sports</a>
+                <a href="#shop?category=books" class="cat-link">Books</a>
+                <a href="#shop?category=automotive" class="cat-link">Automotive</a>
+                <a href="#shop?category=computers" class="cat-link">Computers</a>
+                <a href="#shop?category=groceries" class="cat-link">Groceries</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Bar Overlay (Hidden by default) -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container container">
+            <button class="close-search" id="close-search"><i class="fas fa-times"></i></button>
+            <form id="global-search-form">
+                <input type="text" id="global-search-input" placeholder="Search for products, categories..." autocomplete="off">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Content Area where views will be injected -->
+    <main id="app-root">
+        <!-- Default content before JS kicks in -->
+        <div class="loader-container">
+            <div class="spinner"></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo" data-link>
+                    Fron<span>ex</span>
+                </a>
+                <p>Your one-stop destination for everything from fashion to electronics.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#shop?category=fashion" data-link>Fashion</a></li>
+                    <li><a href="#shop?category=electronics" data-link>Electronics</a></li>
+                    <li><a href="#shop?category=home" data-link>Home & Kitchen</a></li>
+                    <li><a href="#shop?category=beauty" data-link>Beauty</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="#contact" data-link>Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Fronex. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="script.js?v=1.0.1"></script>
+    <script>
+        // Emergency Fallback: Ensure splash screen is hidden after 3 seconds
+        setTimeout(() => {
+            const s = document.getElementById('splash-screen');
+            if (s && s.style.display !== 'none') {
+                console.warn("Fronex: Emergency splash hide triggered.");
+                s.style.opacity = '0';
+                setTimeout(() => { s.style.display = 'none'; }, 600);
+                if (!window.appInitialized) {
+                    // Try to trigger app initialization if it hasn't started
+                    if (typeof updateBadges === 'function') updateBadges();
+                    if (typeof handleRoute === 'function') handleRoute();
+                    if (typeof setupGlobalListeners === 'function') setupGlobalListeners();
+                }
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
